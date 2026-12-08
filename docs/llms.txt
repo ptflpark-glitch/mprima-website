@@ -1,0 +1,324 @@
+# Materia Prima (마테리아프리마)
+
+> Materia Prima Co., Ltd. (주식회사 마테리아프리마) is an industrial materials sourcing company in Seoul, Republic of Korea. It supplies about 250 metals, ceramics, and chemicals, sources specified materials and components, and identifies alternative materials, using a network of 26 manufacturers in China and India — from sample evaluation through import, customs clearance, and production supply in Korea.
+
+마테리아프리마는 서울 강서구의 산업 소재 조달 기업입니다. 메탈·세라믹·케미컬 약 250종을 취급하며 지정 소재·부품 조달과 대체 소재 발굴을 지원하고, 중국·인도 제조사 26곳의 공급망으로 샘플 평가부터 수입·통관, 국내 양산 납품까지 연결합니다.
+
+## Company facts
+- Legal name: Materia Prima Co., Ltd. / 주식회사 마테리아프리마
+- CEO: John H. Park (Joohyeon Park, 박주현) — 30+ years in materials R&D and business management
+- Founded: 2026
+- Address: 294 Banghwa-daero (Magok W Tower), Gangseo-gu, Seoul, Republic of Korea / 서울특별시 강서구 방화대로 294
+- Phone: +82-2-2662-7608
+- Email: johnny@mprima.co.kr
+- Website: https://mprima.co.kr/ (Korean), https://mprima.co.kr/en.html (English)
+- Figures (company profile): ~250 materials, 26 suppliers in China and India, 120 customers
+
+## Services
+- Specified materials and components sourcing (지정 소재·부품 조달): confirm grade, drawing, specs and tolerances; compare manufacturers; documents and samples; import, customs, lot certificates, delivery in Korea.
+- Alternative materials (대체 소재 발굴): for discontinuation, regulation, or process change — equivalent grades, same-family grades, then functional substitutes.
+- Technical services (기술 서비스): patent and research-publication trend reports on supplied materials. Recent example: negative-CTE materials for semiconductor die bonding.
+- Supplier qualification: on-site audits, TDS/SDS/test-report comparison, sample cross-check with analysis in Korea, production lot traceability.
+- Regulatory review before import: new/hazardous chemical classification and registration/notification scope (Korea).
+- New business: overseas sourcing of permanent magnet scrap containing heavy rare earth elements (HREE) and recovery in Korea.
+
+## Materials
+### Metals
+- Germanium / 게르마늄 (Ge) — CAS 7440-56-4
+- Rhodium(III) nitrate / 질산로듐 (Rh(NO3)3) — CAS 10139-58-9
+- Ruthenium(III) chloride / 염화루테늄 (RuCl3) — CAS 10049-08-8
+### Ceramics
+- Boron nitride / 질화붕소 (BN) — CAS 10043-11-5
+- Alumina (aluminium oxide) / 알루미나(산화알루미늄) (Al2O3) — CAS 1344-28-1
+- Magnesium oxide / 산화마그네슘 (MgO) — CAS 1309-48-4
+- Titanium dioxide / 이산화티타늄 (TiO2) — CAS 13463-67-7
+- Zirconium tungstate / 지르코늄텅스테이트 (ZrW2O8)
+- Tantalum pentoxide / 산화탄탈럼 (Ta2O5) — CAS 1314-61-0
+- Niobium pentoxide / 산화나이오븀 (Nb2O5) — CAS 1313-96-8
+- Negative-CTE zeolite / Negative CTE 제올라이트 — CAS on request
+### Chemicals
+- Anisole / 아니솔 (C7H8O) — CAS 100-66-3
+- Cyclohexanone / 사이클로헥사논 (C6H10O) — CAS 108-94-1
+- Dimethyl sulfoxide / 디메틸설폭사이드 (DMSO) — CAS 67-68-5
+- Photoinitiator BAPO (phenylbis(2,4,6-trimethylbenzoyl)phosphine oxide) / 광개시제 BAPO (BAPO) — CAS 162881-26-7
+- Photoinitiator ITX (2-isopropylthioxanthone) / 광개시제 ITX (ITX) — CAS 5495-84-1
+- Potassium permanganate / 과망간산칼륨 (KMnO4) — CAS 7722-64-7
+- Sodium permanganate / 과망간산나트륨 (NaMnO4) — CAS 10101-50-5
+- Acrylic monomers / 아크릴 모노머
+- Silanes and siloxanes / 실란·실록산
+- Inorganic reagents / 무기 시약
+
+## Application cases
+- Adsorbent with conductive material for PFAS (perfluorinated compound) removal from water — customer lab evaluation.
+- Low-alpha alumina (Al2O3) for semiconductor packaging from a Chinese manufacturer — customer pilot evaluation.
+- Thermally conductive filler alternatives: alumina grade change vs. boron nitride blend at constant viscosity — customer pilot evaluation.
+
+## Contact
+Send product name, grade, quantity and delivery date (specified sourcing), or process, current material and target performance (alternatives) to johnny@mprima.co.kr.
+
+## Pages
+- [Full materials catalog, 248 items with CAS numbers](https://mprima.co.kr/materials.html)
+- [Korean homepage](https://mprima.co.kr/)
+- [English homepage](https://mprima.co.kr/en.html)
+
+## Full materials catalog (248 items, name — CAS)
+
+### Inorganics, Metals & Ceramics / 무기화합물·금속·세라믹
+- Aluminum chloride — 7446-70-0
+- Aluminum nitrate (anhydrous) — 13473-90-0
+- Aluminum oxide (Al2O3) — 1344-28-1
+- Ammonium acetate — 631-61-8
+- Ammonium hydroxide — 1336-21-6
+- Ammonium persulfate — 7727-54-0
+- Antimony pentoxide (Sb2O5) — 1314-60-9
+- Barium nitrate — 10022-31-8
+- Boron nitride — 10043-11-5
+- Caesium carbonate — 534-17-8
+- Calcium chloride dihydrate — 10043-52-4
+- Cerium(III) chloride heptahydrate — 18618-55-8
+- Copper(I) iodide — 7681-65-4
+- Copper(II) oxide (CuO) — 1317-38-0
+- Copper(II) pyrophosphate hydrate (Cu2P2O7·xH2O) — 10102-90-6
+- Diammonium hydrogen phosphate ((NH4)2HPO4) — 7783-28-0
+- Dicopper hydroxide phosphate — 12158-74-6
+- Disodium silicate, pentahydrate — 10213-79-3
+- Germanium (Ge) — 7440-56-4
+- Hydrazine sulfate — 10034-93-2
+- Hydrogen peroxide — 7722-84-1
+- Hydroxylamine hydrochloride — 5470-11-1
+- Iron(II) chloride tetrahydrate — 13478-10-9
+- Iron(II) sulfate heptahydrate — 7782-63-0
+- Iron(III) chloride — 7705-08-0
+- Lanthanum(III) oxide — 1312-81-8
+- Lead(II) oxide — 1317-36-8
+- Lithium carbonate — 554-13-2
+- Magnesium oxide — 1309-48-4
+- Magnesium silicate — 1343-88-0
+- Magnesium sulfate (MgSO4) — 7487-88-9
+- Manganese(II) nitrate — 10377-66-9
+- Negative-CTE zeolite (Negative CTE 제올라이트) — CAS on request
+- Nickel(II) oxide — 1313-99-1
+- Niobium(V) oxide — 1313-96-8
+- Potassium carbonate — 584-08-7
+- Potassium iodide — 7681-11-0
+- Potassium permanganate — 7722-64-7
+- Potassium peroxymonosulfate triple salt — 70693-62-8
+- Rhodium(III) nitrate — 10139-58-9
+- Ruthenium(III) chloride — 10049-08-8
+- Ruthenium(III) chloride hydrate — 14898-67-0
+- Silicon tetrachloride — 10026-04-7
+- Sodium acetate — 127-09-3
+- Sodium acetate trihydrate — 6131-90-4
+- Sodium aluminate — 1302-42-7
+- Sodium azide — 26628-22-8
+- Sodium bicarbonate — 144-55-8
+- Sodium bisulfite — 7631-90-5
+- Sodium borohydride — 16940-66-2
+- Sodium carbonate — 497-19-8
+- Sodium chloride (NaCl) — 7647-14-5
+- Sodium hydroxide — 1310-73-2
+- Sodium nitrite — 7632-00-0
+- Sodium periodate — 7790-28-5
+- Sodium permanganate — 10101-50-5
+- Sodium silicate — 1344-09-8
+- Sodium sulfate — 7757-82-6
+- Strontium carbonate — 1633-05-2
+- Tantalum(V) oxide — 1314-61-0
+- Titanium dioxide (rutile) — 1317-80-2
+- Titanium dioxide (TiO2) — 13463-67-7
+- Zinc acetate — 557-34-6
+- Zinc acetate dihydrate — 5970-45-6
+- Zirconia (ZrO2) — 1314-23-4
+- Zirconium tungstate (ZrW2O8) — CAS on request
+
+### Silanes, Siloxanes & Silicones / 실란·실록산·실리콘
+- 1,1,3,3-Tetramethyldisiloxane (TMDSO) — 3277-26-7
+- 1,3,5,7-Tetramethylcyclotetrasiloxane — 2370-88-9
+- 2,4,6,8-Tetramethyl-2,4,6,8-Tetraphenylcyclotetrasiloxane — 77-63-4
+- 3-Aminopropyltrimethoxysilane — 13822-56-5
+- 3-Glycidoxypropyltrimethoxysilane — 2530-83-8
+- Azidotrimethylsilane — 4648-54-8
+- Diethoxydimethylsilane — 78-62-6
+- Dimethyl-diphenyl polysiloxane (Siloxanes and Silicones, di-Me, di-Ph) — 68083-14-7
+- Dimethyldichlorosilane — 75-78-5
+- Dimethyldimethoxysilane — 1112-39-6
+- Diphenylsilanediol — 947-42-2
+- Dodecamethylcyclohexasiloxane — 540-97-6
+- Hexamethyldisiloxane — 107-46-0
+- Hydride-terminated polydimethylsiloxane — 70900-21-9
+- Methylphenyldichlorosilane — 149-74-6
+- Octamethylcyclotetrasiloxane (D4) — 556-67-2
+- Polymethylphenylsiloxane (Siloxanes and Silicones, Me Ph) — 63148-58-3
+- Siloxanes and Silicones — 69013-23-6
+- Siloxanes and Silicones — 68937-54-2
+- Trimethylchlorosilane — 75-77-4
+- Vinyl-terminated polydimethylsiloxane — 68083-19-2
+- β-(3,4-Epoxycyclohexyl)ethyltriethoxysilane — 10217-34-2
+
+### Acrylates, Monomers & Initiators / 아크릴레이트·모노머·광개시제·개시제
+- 2,2'-Azobis(2-methylpropionamidine) dihydrochloride (V-50) — 2997-92-4
+- 2,2'-Diallylbisphenol A — 1745-89-7
+- 2-Allylphenol (2AP) — 1745-81-9
+- 2-Isopropylthioxanthone — 5495-84-1
+- 2-Methyl-4'-(methylthio)-2-morpholinopropiophenone — 71868-10-5
+- 4-Vinylcyclohexene monoxide (1,2-Epoxy-4-vinylcyclohexane) — 106-86-5
+- Acryloyl chloride — 814-68-6
+- Butyl acrylate — 141-32-2
+- Dicyclopentadiene — 77-73-6
+- Dipentaerythritol hexaacrylate — 29570-58-9
+- Dipentaerythritol monohydroxypentaacrylate — 60506-81-2
+- Dodecyl acrylate — 2156-97-0
+- Ethyl acrylate — 140-88-5
+- Hexafluoropropylene (HFP) — 116-15-4
+- Isobornyl acrylate — 5888-33-5
+- Lauryl methacrylate — 142-90-5
+- Methacrylic acid — 79-41-4
+- N,N'-Methylenebisacrylamide — 110-26-9
+- n-Hexyl acrylate — 2499-95-8
+- N-Methylolacrylamide — 924-42-5
+- Phenylbis(2,4,6-trimethylbenzoyl)phosphine oxide — 162881-26-7
+- Stearyl methacrylate — 32360-05-7
+- tert-Butyl methacrylate — 585-07-9
+- tert-Butyl peroxy isopropyl carbonate (TBIC) — 2372-21-6
+- Trimethylolpropane diallyl ether — 682-09-7
+- Trimethylolpropane triacrylate (TMPTA) — 15625-89-5
+- Tris(2-acryloyloxyethyl) isocyanurate — 40220-08-4
+
+### Organic Intermediates & Reagents / 유기 중간체·시약
+- 1,1,1-Triethoxyethane — 78-39-7
+- 1,1-Bis(4-hydroxyphenyl)cyclohexane — 843-55-0
+- 1,2-Hexanediol — 6920-22-5
+- 1,3,5-Benzenetricarbonyl trichloride — 4422-95-1
+- 1,3-Dibromopropane — 627-30-5
+- 1,4-Cyclohexanedimethanol — 105-08-8
+- 1,5,7-Triazabicyclo[4.4.0]dec-5-ene (TBD) — 5807-14-7
+- 1,8-Diazabicyclo[5.4.0]undec-7-ene — 6674-22-2
+- 1-Hexene — 592-41-6
+- 1-Hydroxybenzotriazole — 2592-95-2
+- 2,6-Difluorobenzoic acid — 385-00-2
+- 2,6-Naphthalenedicarboxylic acid — 1141-38-4
+- 2-Chloro-N,N-dimethylacetamide — 2675-89-0
+- 2-Chloro-N-methylacetamide — 96-30-0
+- 2-Iodobenzoic acid — 88-67-5
+- 3-Methyl-3-buten-1-ol — 763-32-6
+- 4,4'-Biphenol — 92-88-6
+- 4,4-Bis(4-hydroxyphenyl)valeric acid (Diphenolic acid) — 126-00-1
+- 4-Acetoxybenzoic acid — 2345-34-8
+- 4-Dimethylaminopyridine — 1122-58-3
+- Acetic acid — 64-19-7
+- Acetyl chloride — 75-36-5
+- Adipic acid — 124-04-9
+- Aniline — 62-53-3
+- Aniline hydrochloride — 142-04-1
+- Anthraquinone — 84-65-1
+- Benzoic anhydride — 93-97-0
+- Benzoyl chloride — 98-88-4
+- Benzyl alcohol — 100-51-6
+- Benzyl chloride — 100-44-7
+- Bicine (N,N-Bis(2-hydroxyethyl)glycine) — 150-25-4
+- Bromoethane — 74-96-4
+- Caprolactam — 105-60-2
+- Chloral — 75-87-6
+- Cyanoacetamide — 107-91-5
+- Dicyclohexylcarbodiimide — 538-75-0
+- Diethyl succinate — 123-25-1
+- Diethylamine — 109-89-7
+- Dimethyl terephthalate — 120-61-6
+- Dimethylamine hydrochloride — 506-59-2
+- Diphenyl ether — 101-84-8
+- Diphenyl sulfide — 139-66-2
+- Ethyl chloroacetate — 105-39-5
+- Ethyl chloroformate — 541-41-3
+- Fluorene — 86-73-7
+- Formic acid — 64-18-6
+- Furfurylamine — 617-89-0
+- Iron(III) acetylacetonate — 14024-18-1
+- Isobutyl nitrite — 542-56-3
+- Isobutyraldehyde — 78-84-2
+- Melamine — 108-78-1
+- Methyl acetoacetate — 105-45-3
+- Methyl chloroacetate — 96-34-4
+- Methyl iodide — 74-88-4
+- N,N-Diisopropylethylamine — 7087-68-5
+- N-Acetyl-L-cysteine — 616-91-1
+- N-Methylmorpholine — 109-02-4
+- Octanoyl chloride — 111-64-8
+- Oxalyl chloride — 79-37-8
+- p-Benzoquinone — 106-51-4
+- p-Toluenesulfonic acid monohydrate — 6192-52-5
+- Phenolphthalein — 77-09-8
+- Phenothiazine — 92-84-2
+- Pivalic acid — 75-98-9
+- Potassium tert-butoxide — 865-47-4
+- Propargyl alcohol — 107-19-7
+- Propionyl chloride — 79-03-8
+- Pyromellitic acid — 89-05-4
+- Sodium ethoxide — 917-61-3
+- Sodium formate — 141-53-7
+- Sodium methoxide — 124-41-4
+- Succinic acid — 110-15-6
+- Terephthalic acid — 100-21-0
+- Terephthaloyl chloride (TPC) — 100-20-9
+- tert-Butylamine — 75-64-9
+- Tetramethylammonium chloride — 75-57-0
+- Tin(II) 2-ethylhexanoate — 301-10-0
+- Triethyl orthoformate — 122-51-0
+- Triethylamine (TEA) — 121-44-8
+- Trifluoroacetic acid — 76-05-1
+- Trimethyl orthoformate — 149-73-5
+- Trimethylamine (TMA) — 75-50-3
+- Trimethylolpropane — 77-99-6
+- Triphenylphosphine oxide — 791-28-6
+- Urea — 57-13-6
+- Valeronitrile — 110-59-8
+
+### Solvents / 용매
+- 1,2-Dichlorobenzene — 95-50-1
+- 1-Pentanol — 71-41-0
+- 2-Ethylhexanol — 104-76-7
+- 2-Pyrrolidone — 616-45-5
+- 3-Methoxybutyl acetate — 4435-53-4
+- Acetonitrile — 75-05-8
+- Anisole — 100-66-3
+- Chloroform — 67-66-3
+- Cyclohexane — 110-82-7
+- Cyclohexanone — 108-94-1
+- Diisopropyl ether — 108-20-3
+- Dimethyl sulfoxide — 67-68-5
+- Ethanol — 64-17-5
+- Ethylene glycol — 107-21-1
+- Ethylene glycol monoethyl ether acetate — 111-15-9
+- Heptane — 142-82-5
+- Isopropyl alcohol — 67-63-0
+- Methanol — 67-56-1
+- Methylene chloride — 75-09-2
+- N,N-Diethylformamide — 617-84-5
+- N,N-Dimethylformamide (DMF) — 68-12-2
+- n-Butanol — 71-36-3
+- n-Hexane — 110-54-3
+- Perchloroethylene (Tetrachloroethylene) — 127-18-4
+- Propylene glycol — 57-55-6
+- Propylene glycol monomethyl ether acetate — 108-65-6
+- tert-Butyl alcohol — 75-65-0
+- Tetrahydrofuran — 109-99-9
+
+### Polymers, Surfactants, Additives & Others / 고분자·계면활성제·첨가제·기타
+- 2,2,4-Trimethyl-1,3-pentanediol monoisobutyrate — 25265-77-4
+- Acid-activated clay — 70131-50-9
+- Celite 545 (flux-calcined diatomaceous earth) — 68855-54-9
+- Chlorinated Paraffin-52 — 85535-85-9
+- Cocamide DEA — 68603-42-9
+- Diatomaceous earth — 61790-53-2
+- Fluoromethane (R-41) — 593-53-3
+- Lauric diethanolamide (N,N-Bis(2-hydroxyethyl)dodecanamide) — 120-40-1
+- Nylon-6 — 25038-54-4
+- Pentaerythritol tetrastearate — 115-83-3
+- Pentafluoroethane (R-125) — 354-33-6
+- Polycarbonate — 25037-45-0
+- Polyvinylpyrrolidone — 9003-39-8
+- PVB — 27360-07-2
+- Sodium decyl sulfate — 142-87-0
+- Sodium dodecyl sulfate — 151-21-3
+- Sodium gluconate — 527-07-1
+- Sodium octyl sulfate — 142-31-4
+- Tannic acid — 1401-55-4
