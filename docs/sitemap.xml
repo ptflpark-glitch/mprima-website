@@ -18,4 +18,40 @@
     <loc>https://mprima.co.kr/materials.html</loc>
     <lastmod>2026-12-08</lastmod>
   </url>
+  <url>
+    <loc>https://mprima.co.kr/metals.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mprima.co.kr/metals.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mprima.co.kr/en-metals.html"/>
+  </url>
+  <url>
+    <loc>https://mprima.co.kr/en-metals.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mprima.co.kr/metals.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mprima.co.kr/en-metals.html"/>
+  </url>
+  <url>
+    <loc>https://mprima.co.kr/ceramics.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mprima.co.kr/ceramics.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mprima.co.kr/en-ceramics.html"/>
+  </url>
+  <url>
+    <loc>https://mprima.co.kr/en-ceramics.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mprima.co.kr/ceramics.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mprima.co.kr/en-ceramics.html"/>
+  </url>
+  <url>
+    <loc>https://mprima.co.kr/chemicals.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mprima.co.kr/chemicals.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mprima.co.kr/en-chemicals.html"/>
+  </url>
+  <url>
+    <loc>https://mprima.co.kr/en-chemicals.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mprima.co.kr/chemicals.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mprima.co.kr/en-chemicals.html"/>
+  </url>
 </urlset>

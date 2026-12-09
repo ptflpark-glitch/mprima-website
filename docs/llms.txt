@@ -20,7 +20,8 @@
 - Technical services (기술 서비스): patent and research-publication trend reports on supplied materials. Recent example: negative-CTE materials for semiconductor die bonding.
 - Supplier qualification: on-site audits, TDS/SDS/test-report comparison, sample cross-check with analysis in Korea, production lot traceability.
 - Regulatory review before import: new/hazardous chemical classification and registration/notification scope (Korea).
-- New business: overseas sourcing of permanent magnet scrap containing heavy rare earth elements (HREE) and recovery in Korea.
+- New business: overseas sourcing of permanent magnet scrap containing heavy rare earth elements (HREE) and supply to recovery companies in Korea.
+- New business: contract development and manufacturing (외주 개발·가공) — Materia Prima designs ceramic powders and organic materials to customer specifications, outsources production to qualified partner manufacturers and manages quality and schedules.
 
 ## Materials
 ### Metals
@@ -49,7 +50,7 @@
 - Inorganic reagents / 무기 시약
 
 ## Application cases
-- Adsorbent with conductive material for PFAS (perfluorinated compound) removal from water — customer lab evaluation.
+- Application development of a conductive material in adsorbents for PFAS (perfluorinated compound) removal from water — customer lab evaluation.
 - Low-alpha alumina (Al2O3) for semiconductor packaging from a Chinese manufacturer — customer pilot evaluation.
 - Thermally conductive filler alternatives: alumina grade change vs. boron nitride blend at constant viscosity — customer pilot evaluation.
 
@@ -57,6 +58,9 @@
 Send product name, grade, quantity and delivery date (specified sourcing), or process, current material and target performance (alternatives) to johnny@mprima.co.kr.
 
 ## Pages
+- [Metals & precious metal compounds (KO)](https://mprima.co.kr/metals.html) / [EN](https://mprima.co.kr/en-metals.html)
+- [Ceramic powders (KO)](https://mprima.co.kr/ceramics.html) / [EN](https://mprima.co.kr/en-ceramics.html)
+- [Chemicals (KO)](https://mprima.co.kr/chemicals.html) / [EN](https://mprima.co.kr/en-chemicals.html)
 - [Full materials catalog, 248 items with CAS numbers](https://mprima.co.kr/materials.html)
 - [Korean homepage](https://mprima.co.kr/)
 - [English homepage](https://mprima.co.kr/en.html)
