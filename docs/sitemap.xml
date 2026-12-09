@@ -54,4 +54,88 @@
     <xhtml:link rel="alternate" hreflang="ko" href="https://mprima.co.kr/chemicals.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mprima.co.kr/en-chemicals.html"/>
   </url>
+  <url>
+    <loc>https://mprima.co.kr/about.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mprima.co.kr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mprima.co.kr/en-about.html"/>
+  </url>
+  <url>
+    <loc>https://mprima.co.kr/en-about.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mprima.co.kr/about.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mprima.co.kr/en-about.html"/>
+  </url>
+  <url>
+    <loc>https://mprima.co.kr/services.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mprima.co.kr/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mprima.co.kr/en-services.html"/>
+  </url>
+  <url>
+    <loc>https://mprima.co.kr/en-services.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mprima.co.kr/services.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mprima.co.kr/en-services.html"/>
+  </url>
+  <url>
+    <loc>https://mprima.co.kr/products.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mprima.co.kr/products.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mprima.co.kr/en-products.html"/>
+  </url>
+  <url>
+    <loc>https://mprima.co.kr/en-products.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mprima.co.kr/products.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mprima.co.kr/en-products.html"/>
+  </url>
+  <url>
+    <loc>https://mprima.co.kr/quality.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mprima.co.kr/quality.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mprima.co.kr/en-quality.html"/>
+  </url>
+  <url>
+    <loc>https://mprima.co.kr/en-quality.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mprima.co.kr/quality.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mprima.co.kr/en-quality.html"/>
+  </url>
+  <url>
+    <loc>https://mprima.co.kr/cases.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mprima.co.kr/cases.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mprima.co.kr/en-cases.html"/>
+  </url>
+  <url>
+    <loc>https://mprima.co.kr/en-cases.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mprima.co.kr/cases.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mprima.co.kr/en-cases.html"/>
+  </url>
+  <url>
+    <loc>https://mprima.co.kr/new-business.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mprima.co.kr/new-business.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mprima.co.kr/en-new-business.html"/>
+  </url>
+  <url>
+    <loc>https://mprima.co.kr/en-new-business.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mprima.co.kr/new-business.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mprima.co.kr/en-new-business.html"/>
+  </url>
+  <url>
+    <loc>https://mprima.co.kr/contact.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mprima.co.kr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mprima.co.kr/en-contact.html"/>
+  </url>
+  <url>
+    <loc>https://mprima.co.kr/en-contact.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mprima.co.kr/contact.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mprima.co.kr/en-contact.html"/>
+  </url>
 </urlset>

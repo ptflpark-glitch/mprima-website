@@ -58,6 +58,13 @@
 Send product name, grade, quantity and delivery date (specified sourcing), or process, current material and target performance (alternatives) to johnny@mprima.co.kr.
 
 ## Pages
+- [About Us (KO)](https://mprima.co.kr/about.html) / [EN](https://mprima.co.kr/en-about.html)
+- [Services (KO)](https://mprima.co.kr/services.html) / [EN](https://mprima.co.kr/en-services.html)
+- [Materials (KO)](https://mprima.co.kr/products.html) / [EN](https://mprima.co.kr/en-products.html)
+- [Supply & Quality (KO)](https://mprima.co.kr/quality.html) / [EN](https://mprima.co.kr/en-quality.html)
+- [Supply Cases (KO)](https://mprima.co.kr/cases.html) / [EN](https://mprima.co.kr/en-cases.html)
+- [New Business (KO)](https://mprima.co.kr/new-business.html) / [EN](https://mprima.co.kr/en-new-business.html)
+- [Contact (KO)](https://mprima.co.kr/contact.html) / [EN](https://mprima.co.kr/en-contact.html)
 - [Metals & precious metal compounds (KO)](https://mprima.co.kr/metals.html) / [EN](https://mprima.co.kr/en-metals.html)
 - [Ceramic powders (KO)](https://mprima.co.kr/ceramics.html) / [EN](https://mprima.co.kr/en-ceramics.html)
 - [Chemicals (KO)](https://mprima.co.kr/chemicals.html) / [EN](https://mprima.co.kr/en-chemicals.html)
